@@ -1,8 +1,8 @@
 class AxisIp < Formula
   desc "Discover Axis cameras over mDNS and change their IPv4 address via VAPIX"
   homepage "https://github.com/bellx2/axis-ip"
-  url "https://github.com/bellx2/axis-ip/archive/refs/tags/v0.5.0.tar.gz"
-  sha256 "60e3a75d4a8cd9ae9356f816e219a23b349e0f3869af6fd85ef415763a435871"
+  url "https://github.com/bellx2/axis-ip/archive/refs/tags/v0.5.1.tar.gz"
+  sha256 "7414ff9f7e0bca6de95de034942e3683e172dc82c45ef766a8098b9e30a1a18c"
   license "MIT"
 
   depends_on "go" => :build
